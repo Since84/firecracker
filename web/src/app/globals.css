@@ -1,4 +1,4 @@
-@import "tailwindcss";
 @plugin "daisyui";
+@import "tailwindcss";
 
 /* Keep global CSS minimal to let DaisyUI control theme colors/typography */
