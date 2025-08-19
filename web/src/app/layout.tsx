@@ -28,10 +28,14 @@ export default function RootLayout({
       >
         <div className="navbar bg-base-100 border-b">
           <div className="flex-1">
-            <a className="btn btn-ghost text-xl">🔥 Firecracker</a>
+            <a href="/" className="btn btn-ghost text-xl">🔥 Firecracker</a>
           </div>
           <div className="flex-none gap-2">
-            <button className="btn btn-primary">Get Started</button>
+            <a href="/coach" className="btn">Coach</a>
+            <a href="/coach/teams" className="btn btn-ghost">Teams</a>
+            <a href="/coach/drills" className="btn btn-ghost">Drills</a>
+            <a href="/coach/practices" className="btn btn-ghost">Practices</a>
+            <a href="/coach/games" className="btn btn-ghost">Games</a>
           </div>
         </div>
         <main className="container mx-auto p-6">{children}</main>
