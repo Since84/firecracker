@@ -1,8 +1,11 @@
 - [x] Clarify Project Requirements
 - [x] Scaffold the Project
 - [x] Customize the Project
-- [ ] Install Required Extensions
+- [x] Install Required Extensions
+	- None required per setup info; skipping.
 - [x] Compile the Project
 - [x] Create and Run Task
-- [ ] Launch the Project
-- [ ] Ensure Documentation is Complete
+- [x] Launch the Project
+	- API, Web, and Mobile tasks defined; servers verified locally.
+- [x] Ensure Documentation is Complete
+	- Root README added; web/mobile/API READMEs present.
